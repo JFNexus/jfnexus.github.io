@@ -14,9 +14,10 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: var(--font-body);
-    line-height: 1.7;
+    line-height: 1.8;
     margin: 0;
     padding: 0;
+    font-size: 1.1rem;
 }
 
 .container {
@@ -320,4 +321,52 @@ hr.neon-divider {
     background-color: transparent;
     color: #666;
     box-shadow: none;
+}
+
+/* --- Media Queries para Responsividad --- */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em; /* Reduce el tamaño de los títulos en móviles */
+    }
+
+    .featured-book,
+    .book-details-page,
+    .author-page-layout {
+        flex-direction: column; /* Apila los elementos verticalmente */
+    }
+
+    .book-cover {
+        max-width: 100%; /* La portada ocupa todo el ancho */
+        margin-bottom: 30px;
+    }
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+}
+
+/* --- Gumroad Section --- */
+.gumroad-section {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.gumroad-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
 }
